@@ -12,7 +12,7 @@ START = "2026-01-01"
 END = (date.today() - timedelta(days=2)).isoformat()
 
 # 1. Doc ranh gioi tinh
-tinh = gpd.read_file("data/tinh.geojson").to_crs(4326)
+tinh = gpd.read_file("tinh.geojson").to_crs(4326)
 tinh = tinh[tinh.geometry.type.isin(["Polygon", "MultiPolygon"])]
 tinh_geom = tinh.geometry.union_all()
 
