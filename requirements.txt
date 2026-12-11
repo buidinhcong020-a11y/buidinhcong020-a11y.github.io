@@ -3,4 +3,5 @@ pandas
 plotly
 geopandas
 folium
-
+matplotlib
+scipy
